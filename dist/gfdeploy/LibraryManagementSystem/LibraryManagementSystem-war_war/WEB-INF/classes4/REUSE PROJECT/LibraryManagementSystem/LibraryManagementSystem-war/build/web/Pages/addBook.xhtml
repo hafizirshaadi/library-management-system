@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:f="http://xmlns.jcp.org/jsf/core">
+    <head>
+        <title>Add New Book</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <style>
+            
+            body {
+                font-family: 'Roboto', Arial, sans-serif;
+                background-color: #e9ecef;
+                margin: 0;
+                padding: 0;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+            }
+
+           
+            .form-container {
+                width: 90%;
+                max-width: 500px;
+                background-color: #ffffff;
+                padding: 30px 60px;
+                border-radius: 12px;
+                box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+                transition: transform 0.3s, box-shadow 0.3s;
+            }
+            .form-container:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
+            }
+
+            .form-container h2 {
+                text-align: center;
+                font-size: 24px;
+                color: #333;
+                margin-bottom: 20px;
+                font-weight: bold;
+            }
+
+            .form-container input {
+                width: 100%;
+                padding: 12px 5px;
+                margin-bottom: 15px;
+                border: 1px solid #ccc;
+                border-radius: 8px;
+                font-size: 14px;
+                background-color: #f8f9fa;
+                transition: border-color 0.3s, box-shadow 0.3s;
+            }
+            .form-container input:focus {
+                outline: none;
+                border-color: #17a2b8;
+                box-shadow: 0 0 5px rgba(23, 162, 184, 0.5);
+                background-color: #ffffff;
+            }
+            .form-container input[readonly] {
+                background-color: #e9ecef;
+                cursor: not-allowed;
+            }
+
+            .form-container .add {
+                width: 100%;
+                padding: 12px 20px;
+                background-color: #28a745; 
+                color: #ffffff;
+                border: none;
+                border-radius: 8px;
+                font-size: 16px;
+                font-weight: bold;
+                cursor: pointer;
+                transition: background-color 0.3s, transform 0.2s;
+                margin-bottom: 10px;
+            }
+            .form-container .add:hover {
+                background-color: #218838;
+                transform: translateY(-2px);
+            }
+
+            .form-container .cancel {
+                width: 100%;
+                padding: 12px 20px;
+                background-color: #dc3545; 
+                color: #ffffff;
+                border: none;
+                border-radius: 8px;
+                font-size: 16px;
+                font-weight: bold;
+                cursor: pointer;
+                transition: background-color 0.3s, transform 0.2s;
+            }
+            .form-container .cancel:hover {
+                background-color: #c82333;
+                transform: translateY(-2px);
+            }
+
+            @media (max-width: 600px) {
+                .form-container {
+                    padding: 20px;
+                }
+                .form-container h2 {
+                    font-size: 20px;
+                }
+            }
+
+            .error-message {
+                color: red;
+                margin-top: 10px;
+                font-size: 14px;
+                text-align: center;
+                padding: 5px;
+                border: 1px solid red;
+                background-color: #f8d7da;
+                border-radius: 4px;
+            }
+        </style>
+    </head>
+    <h:body>
+        <h:form class="form-container">
+            <h2>Add New Book</h2>
+
+            <!-- Book Title -->
+            <h:outputLabel for="booktitle" value="Book Title:" />
+            <h:inputText id="booktitle" value="#{adminMenuController.newBook.booktitle}" required="true" />
+
+            <!-- Author -->
+            <h:outputLabel for="bookauthor" value="Author:" />
+            <h:inputText id="bookauthor" value="#{adminMenuController.newBook.bookauthor}" required="true" />
+
+            <!-- Genre -->
+            <h:outputLabel for="genre" value="Genre:" />
+            <h:inputText id="genre" value="#{adminMenuController.newBook.genre}" required="true" />
+
+            <!-- Publish Date (dd/MM/yyyy) -->
+            <h:outputLabel for="publishdate" value="Publish Date (dd/MM/yyyy):" />
+            <h:inputText id="publishdate" value="#{adminMenuController.newBook.publishdate}" required="true" />
+
+            <!-- Book Status -->
+            <h:outputLabel for="bookstatus" value="Book Status:" />
+            <h:inputText id="bookstatus" value="#{adminMenuController.newBook.bookstatus}" readonly="true" />
+
+            <!-- Buttons -->
+            <h:commandButton value="Add Book" action="#{adminMenuController.addBookAction()}" styleClass="add" />
+            <h:button value="Cancel" outcome="adminMenu.xhtml" styleClass="cancel" />
+
+            <h:messages globalOnly="true" styleClass="error-message" />
+        </h:form>
+    </h:body>
+</html>

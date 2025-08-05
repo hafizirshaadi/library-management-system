@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:ui="http://xmlns.jcp.org/jsf/facelets"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:f="http://xmlns.jcp.org/jsf/core">
+
+    <ui:composition template="/template.xhtml">
+        <ui:define name="title">
+            <h:outputText value="#{bundle.EditBorrowhistoryTitle}"></h:outputText>
+        </ui:define>
+        <ui:define name="body">
+            <h:panelGroup id="messagePanel" layout="block">
+                <h:messages errorStyle="color: red" infoStyle="color: green" layout="table"/>
+            </h:panelGroup>
+            <h:form>
+                <h:panelGrid columns="2">
+                    <h:outputLabel value="#{bundle.EditBorrowhistoryLabel_borrowid}" for="borrowid" />
+                    <h:inputText id="borrowid" value="#{borrowhistoryController.selected.borrowid}" title="#{bundle.EditBorrowhistoryTitle_borrowid}" required="true" requiredMessage="#{bundle.EditBorrowhistoryRequiredMessage_borrowid}"/>
+                    <h:outputLabel value="#{bundle.EditBorrowhistoryLabel_username}" for="username" />
+                    <h:inputText id="username" value="#{borrowhistoryController.selected.username}" title="#{bundle.EditBorrowhistoryTitle_username}" required="true" requiredMessage="#{bundle.EditBorrowhistoryRequiredMessage_username}"/>
+                    <h:outputLabel value="#{bundle.EditBorrowhistoryLabel_booktitle}" for="booktitle" />
+                    <h:inputText id="booktitle" value="#{borrowhistoryController.selected.booktitle}" title="#{bundle.EditBorrowhistoryTitle_booktitle}" required="true" requiredMessage="#{bundle.EditBorrowhistoryRequiredMessage_booktitle}"/>
+                    <h:outputLabel value="#{bundle.EditBorrowhistoryLabel_borrowdate}" for="borrowdate" />
+                    <h:inputText id="borrowdate" value="#{borrowhistoryController.selected.borrowdate}" title="#{bundle.EditBorrowhistoryTitle_borrowdate}" required="true" requiredMessage="#{bundle.EditBorrowhistoryRequiredMessage_borrowdate}"/>
+                    <h:outputLabel value="#{bundle.EditBorrowhistoryLabel_returndate}" for="returndate" />
+                    <h:inputText id="returndate" value="#{borrowhistoryController.selected.returndate}" title="#{bundle.EditBorrowhistoryTitle_returndate}" required="true" requiredMessage="#{bundle.EditBorrowhistoryRequiredMessage_returndate}"/>
+                    <h:outputLabel value="#{bundle.EditBorrowhistoryLabel_bookid}" for="bookid" />
+                    <h:selectOneMenu id="bookid" value="#{borrowhistoryController.selected.bookid}" title="#{bundle.EditBorrowhistoryTitle_bookid}" >
+                        <f:selectItems value="#{booksController.itemsAvailableSelectOne}"/>
+                    </h:selectOneMenu>
+                </h:panelGrid>
+                <h:commandLink action="#{borrowhistoryController.update}" value="#{bundle.EditBorrowhistorySaveLink}"/>
+                <br />
+                <br />
+                <h:link outcome="View" value="#{bundle.EditBorrowhistoryViewLink}"/>
+                <br />
+                <h:commandLink action="#{borrowhistoryController.prepareList}" value="#{bundle.EditBorrowhistoryShowAllLink}" immediate="true"/>
+                <br />
+                <br />
+                <h:link outcome="/index" value="#{bundle.EditBorrowhistoryIndexLink}" />
+            </h:form>
+        </ui:define>
+    </ui:composition>
+
+</html>

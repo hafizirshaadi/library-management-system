@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html">
+
+<h:head>
+    <title>Login</title>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .login-container {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 400px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        .form-label {
+            margin-bottom: 8px;
+            color: #555;
+        }
+
+        .input-field {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .input-field:focus {
+            border-color: #007bff;
+            outline: none;
+        }
+
+        .button-container {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .submit-button {
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            width: 100%;
+            transition: background-color 0.3s ease;
+        }
+
+        .submit-button:hover {
+            background-color: #0056b3;
+        }
+
+        .register-button {
+            padding: 10px 20px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+            width: 100%;
+            transition: background-color 0.3s ease;
+        }
+
+        .register-button:hover {
+            background-color: #218838;
+        }
+
+        .error-message {
+            color: red;
+            text-align: center;
+            margin-top: 10px;
+        }
+    </style>
+</h:head>
+
+<h:body>
+    <h:form>
+        <div class="login-container">
+            <h1>Login</h1>
+
+            <h:panelGrid columns="2">
+                <h:outputLabel value="Username:" for="username" styleClass="form-label"/>
+                <h:inputText id="username" value="#{loginController.username}" required="true" requiredMessage="Username is required" styleClass="input-field" />
+
+                <h:outputLabel value="Password:" for="password" styleClass="form-label"/>
+                <h:inputSecret id="password" value="#{loginController.password}" required="true" requiredMessage="Password is required" styleClass="input-field" />
+            </h:panelGrid>
+
+            <!-- Center the login button -->
+            <div class="button-container">
+                <h:commandButton value="Login" action="#{loginController.login}" styleClass="submit-button" />
+            </div>
+
+            <div class="button-container">
+                <h:button value="Register" outcome="Pages/register.xhtml?faces-redirect=true" styleClass="register-button"/>
+            </div>
+
+            <h:messages styleClass="error-message"/>
+        </div>
+    </h:form>
+</h:body>
+
+</html>

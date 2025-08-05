@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:f="http://xmlns.jcp.org/jsf/core">
+    <head>
+        <title>User Activity</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <style>
+            body {
+                font-family: 'Roboto', Arial, sans-serif;
+                background-color: #e9ecef;
+                margin: 0;
+                padding: 0;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                height: 100vh;
+            }
+
+            .activity-table {
+                width: 90%;
+                max-width: 1000px;
+                margin: 20px auto;
+                border-collapse: collapse;
+                background-color: #ffffff;
+                border-radius: 8px;
+                overflow: hidden;
+                box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+            }
+            .activity-table th,
+            .activity-table td {
+                padding: 12px 15px;
+                text-align: left;
+                border: 1px solid #ddd;
+            }
+            .activity-table th {
+                background-color: #00004e; 
+                color: white;
+                font-size: 16px;
+                text-transform: uppercase;
+                letter-spacing: 1px;
+            }
+            .activity-table tr:nth-child(even) {
+                background-color: #f9f9f9;
+            }
+            .activity-table tr:hover {
+                background-color: #f1f1f1;
+            }
+
+            .back-button {
+                margin: 20px auto;
+                padding: 12px 20px;
+                background-color: #28a745;
+                color: white;
+                text-align: center;
+                border-radius: 8px;
+                text-decoration: none;
+                font-size: 16px;
+                font-weight: bold;
+                display: inline-block; 
+                cursor: pointer;
+                transition: background-color 0.3s, transform 0.2s;
+            }
+            .back-button:hover {
+                background-color: #218838;
+                transform: translateY(-2px);
+            }
+
+            .button-container {
+                text-align: center; 
+                margin-top: 20px;
+            }
+
+            @media (max-width: 600px) {
+                .activity-table {
+                    font-size: 12px;
+                }
+                .back-button {
+                    width: 100%;
+                }
+            }
+        </style>
+    </head>
+    <h:body>
+        <h:form>
+            <div class="form-container">
+                <h2 style="text-align: center; font-size: 24px; color: #333; font-weight: bold; margin-bottom: 20px;">
+                    User Activity
+                </h2>
+
+                <!-- Data Table -->
+                <h:dataTable value="#{adminMenuController.borrowHistoryList}" var="activity" styleClass="activity-table">
+                    <h:column>
+                        <f:facet name="header">Username</f:facet>
+                            #{activity.username}
+                    </h:column>
+                    <h:column>
+                        <f:facet name="header">Book Title</f:facet>
+                        #{activity.bookid.booktitle} <!-- Accessing booktitle through bookid -->
+                    </h:column>
+                    <h:column>
+                        <f:facet name="header">Borrow Date</f:facet>
+                            #{activity.borrowdate}
+                    </h:column>
+                    <h:column>
+                        <f:facet name="header">Return Date</f:facet>
+                            #{activity.returndate}
+                    </h:column>
+                </h:dataTable>
+
+                <!-- Back Button -->
+                <div class="button-container">
+                    <h:button value="Back to Admin Menu" outcome="adminMenu.xhtml" styleClass="back-button" />
+                </div>
+            </div>
+        </h:form>
+    </h:body>
+</html>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/web/Pages/menu.xhtml</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/web/Pages/viewBooks.xhtml</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/src/java/jsf/LoginController.java</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/web/Pages/editBook.xhtml</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/src/java/entities/Admin.java</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/src/java/jsf/RegistrationController.java</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/web/resources/css/styles.css</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/src/java/jsf/AdminController.java</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/src/java/sessions/BorrowhistoryFacade.java</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/src/java/jsf/BooksController.java</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/web/template.xhtml</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/web/resources/css/jsfcrud.css</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/src/java/sessions/UsersFacade.java</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/src/java/entities/Books.java</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/web/WEB-INF/web.xml</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/src/java/jsf/UsersController.java</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/src/java/jsf/UserSession.java</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/src/java/jsf/BorrowhistoryController.java</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/web/Pages/adminMenu.xhtml</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/web/Pages/returnBook.xhtml</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/src/java/sessions/BooksFacade.java</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/src/java/jsf/AdminMenuController.java</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/src/java/jsf/ReturnBookController.java</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/web/Pages/login.xhtml</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/web/Pages/register.xhtml</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/src/java/entities/Borrowhistory.java</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/web/Pages/addBook.xhtml</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/src/java/sessions/AdminFacade.java</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/src/java/jsf/LoginController2.java</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/web/Pages/userActivity.xhtml</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/web/index.xhtml</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/src/java/sessions/AbstractFacade.java</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/src/java/jsf/ViewBooksController.java</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/src/java/jsf/MenuController.java</file>
+            <file>file:/D:/UNIKL/SEM%204/REUSE%20PROJECT/LibraryManagementSystem/LibraryManagementSystem-war/src/java/entities/Users.java</file>
+        </group>
+    </open-files>
+</project-private>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:ui="http://xmlns.jcp.org/jsf/facelets"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:f="http://xmlns.jcp.org/jsf/core">
+
+    <ui:composition template="/template.xhtml">
+        <ui:define name="title">
+            <h:outputText value="#{bundle.EditBooksTitle}"></h:outputText>
+        </ui:define>
+        <ui:define name="body">
+            <h:panelGroup id="messagePanel" layout="block">
+                <h:messages errorStyle="color: red" infoStyle="color: green" layout="table"/>
+            </h:panelGroup>
+            <h:form>
+                <h:panelGrid columns="2">
+                    <h:outputLabel value="#{bundle.EditBooksLabel_bookid}" for="bookid" />
+                    <h:inputText id="bookid" value="#{booksController.selected.bookid}" title="#{bundle.EditBooksTitle_bookid}" required="true" requiredMessage="#{bundle.EditBooksRequiredMessage_bookid}"/>
+                    <h:outputLabel value="#{bundle.EditBooksLabel_booktitle}" for="booktitle" />
+                    <h:inputText id="booktitle" value="#{booksController.selected.booktitle}" title="#{bundle.EditBooksTitle_booktitle}" required="true" requiredMessage="#{bundle.EditBooksRequiredMessage_booktitle}"/>
+                    <h:outputLabel value="#{bundle.EditBooksLabel_bookauthor}" for="bookauthor" />
+                    <h:inputText id="bookauthor" value="#{booksController.selected.bookauthor}" title="#{bundle.EditBooksTitle_bookauthor}" required="true" requiredMessage="#{bundle.EditBooksRequiredMessage_bookauthor}"/>
+                    <h:outputLabel value="#{bundle.EditBooksLabel_genre}" for="genre" />
+                    <h:inputText id="genre" value="#{booksController.selected.genre}" title="#{bundle.EditBooksTitle_genre}" required="true" requiredMessage="#{bundle.EditBooksRequiredMessage_genre}"/>
+                    <h:outputLabel value="#{bundle.EditBooksLabel_publishdate}" for="publishdate" />
+                    <h:inputText id="publishdate" value="#{booksController.selected.publishdate}" title="#{bundle.EditBooksTitle_publishdate}" required="true" requiredMessage="#{bundle.EditBooksRequiredMessage_publishdate}"/>
+                    <h:outputLabel value="#{bundle.EditBooksLabel_bookstatus}" for="bookstatus" />
+                    <h:inputText id="bookstatus" value="#{booksController.selected.bookstatus}" title="#{bundle.EditBooksTitle_bookstatus}" required="true" requiredMessage="#{bundle.EditBooksRequiredMessage_bookstatus}"/>
+                </h:panelGrid>
+                <h:commandLink action="#{booksController.update}" value="#{bundle.EditBooksSaveLink}"/>
+                <br />
+                <br />
+                <h:link outcome="View" value="#{bundle.EditBooksViewLink}"/>
+                <br />
+                <h:commandLink action="#{booksController.prepareList}" value="#{bundle.EditBooksShowAllLink}" immediate="true"/>
+                <br />
+                <br />
+                <h:link outcome="/index" value="#{bundle.EditBooksIndexLink}" />
+            </h:form>
+        </ui:define>
+    </ui:composition>
+
+</html>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:ui="http://xmlns.jcp.org/jsf/facelets"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:f="http://xmlns.jcp.org/jsf/core">
+
+    <ui:composition template="/template.xhtml">
+        <ui:define name="title">
+            <h:outputText value="#{bundle.ListBorrowhistoryTitle}"></h:outputText>
+        </ui:define>
+        <ui:define name="body">
+            <h:form styleClass="jsfcrud_list_form">
+                <h:panelGroup id="messagePanel" layout="block">
+                    <h:messages errorStyle="color: red" infoStyle="color: green" layout="table"/>
+                </h:panelGroup>
+                <h:outputText escape="false" value="#{bundle.ListBorrowhistoryEmpty}" rendered="#{borrowhistoryController.items.rowCount == 0}"/>
+                <h:panelGroup rendered="#{borrowhistoryController.items.rowCount > 0}">
+                    <h:outputText value="#{borrowhistoryController.pagination.pageFirstItem + 1}..#{borrowhistoryController.pagination.pageLastItem + 1}/#{borrowhistoryController.pagination.itemsCount}"/>&nbsp;
+                    <h:commandLink action="#{borrowhistoryController.previous}" value="#{bundle.Previous} #{borrowhistoryController.pagination.pageSize}" rendered="#{borrowhistoryController.pagination.hasPreviousPage}"/>&nbsp;
+                    <h:commandLink action="#{borrowhistoryController.next}" value="#{bundle.Next} #{borrowhistoryController.pagination.pageSize}" rendered="#{borrowhistoryController.pagination.hasNextPage}"/>&nbsp;
+                    <h:dataTable value="#{borrowhistoryController.items}" var="item" border="0" cellpadding="2" cellspacing="0" rowClasses="jsfcrud_odd_row,jsfcrud_even_row" rules="all" style="border:solid 1px">
+                        <h:column>
+                            <f:facet name="header">
+                                <h:outputText value="#{bundle.ListBorrowhistoryTitle_borrowid}"/>
+                            </f:facet>
+                            <h:outputText value="#{item.borrowid}"/>
+                        </h:column>
+                        <h:column>
+                            <f:facet name="header">
+                                <h:outputText value="#{bundle.ListBorrowhistoryTitle_username}"/>
+                            </f:facet>
+                            <h:outputText value="#{item.username}"/>
+                        </h:column>
+                        <h:column>
+                            <f:facet name="header">
+                                <h:outputText value="#{bundle.ListBorrowhistoryTitle_booktitle}"/>
+                            </f:facet>
+                            <h:outputText value="#{item.booktitle}"/>
+                        </h:column>
+                        <h:column>
+                            <f:facet name="header">
+                                <h:outputText value="#{bundle.ListBorrowhistoryTitle_borrowdate}"/>
+                            </f:facet>
+                            <h:outputText value="#{item.borrowdate}"/>
+                        </h:column>
+                        <h:column>
+                            <f:facet name="header">
+                                <h:outputText value="#{bundle.ListBorrowhistoryTitle_returndate}"/>
+                            </f:facet>
+                            <h:outputText value="#{item.returndate}"/>
+                        </h:column>
+                        <h:column>
+                            <f:facet name="header">
+                                <h:outputText value="#{bundle.ListBorrowhistoryTitle_bookid}"/>
+                            </f:facet>
+                            <h:outputText value="#{item.bookid}"/>
+                        </h:column>
+                        <h:column>
+                            <f:facet name="header">
+                                <h:outputText value="&nbsp;"/>
+                            </f:facet>
+                            <h:commandLink action="#{borrowhistoryController.prepareView}" value="#{bundle.ListBorrowhistoryViewLink}"/>
+                            <h:outputText value=" "/>
+                            <h:commandLink action="#{borrowhistoryController.prepareEdit}" value="#{bundle.ListBorrowhistoryEditLink}"/>
+                            <h:outputText value=" "/>
+                            <h:commandLink action="#{borrowhistoryController.destroy}" value="#{bundle.ListBorrowhistoryDestroyLink}"/>
+                        </h:column>
+                    </h:dataTable>
+                </h:panelGroup>
+                <br />
+                <h:commandLink action="#{borrowhistoryController.prepareCreate}" value="#{bundle.ListBorrowhistoryCreateLink}"/>
+                <br />
+                <br />
+                <h:link outcome="/index" value="#{bundle.ListBorrowhistoryIndexLink}"/>
+            </h:form>
+        </ui:define>
+    </ui:composition>
+
+</html>
